@@ -1,0 +1,1 @@
+Open index.html using VS Code Live Server or a static web host. Upload all folders together. External stock photos, maps and icon CDN require internet. Reservation uses email; no secure backend. Social icons are placeholders pending official URLs.
