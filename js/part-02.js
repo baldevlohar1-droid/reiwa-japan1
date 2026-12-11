@@ -1,0 +1,1 @@
+document.getElementById('booking').addEventListener('submit',function(e){e.preventDefault();const f=new FormData(this);const body=Array.from(f.entries()).map(([k,v])=>k+': '+v).join('\n');location.href='mailto:reiwa05250@gmail.com?subject='+encodeURIComponent('お問い合わせ・来店予約')+'&body='+encodeURIComponent(body);});
